@@ -1,2 +1,2 @@
 This is a basic introduction to [Webpack](http://webpack.github.io/docs/what-is-webpack.html). This tutorial is derived from various resources. Primarily [this tutorial](http://webpack.github.io/docs/tutorials/getting-started/) seemed to me easy to start. 
- 
+I have tried to make this guide as simple as possible to ease a beginner who is curious to learn web development and who didn't involve in much coding. So if you don't want to understand concepts in Lehman's terms please directly jump to the below listed resources what I found to be great source for developer.
