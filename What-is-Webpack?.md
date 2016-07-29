@@ -1,0 +1,1 @@
+[Angular documentation](https://angular.io/docs/ts/latest/guide/webpack.html) defines "Webpack as a powerful module bundler. A bundle is a JavaScript file that incorporate assets that belong together and should be served to the client in a response to a single file request."
